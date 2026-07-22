@@ -7,7 +7,7 @@ const {
     actualizarPedido,
     actualizarEstadoPedido,
     eliminarPedido
-} = require("../controllers/pedidoController");
+} = require("../controllers/pedidocontroller");
 
 const authMiddleware = require(
     "../middlewares/authMiddleware"
